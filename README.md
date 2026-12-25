@@ -3,7 +3,7 @@
 
 # Hi, I'm Nihal Reddy Gaddam
 
-### Software Developer | Python | Problem Solver
+### Aspiring Software Development Engineer | Python | Problem Solver
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=450&lines=Aspiring+Software+Development+Engineer;Python+Developer;Data+Structures+%26+Algorithms;Code.+Learn.+Build.+Repeat.)](https://git.io/typing-svg)
 
